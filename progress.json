@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T23:39:30.413Z",
+  "generated_at": "2026-12-01T22:47:52.549Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -653,6 +653,19 @@
       "path": "math/0039-bias-variance-decomposition",
       "first_solved_at": "2026-11-25T23:39:29.151Z",
       "last_pushed_at": "2026-11-25T23:39:29.151Z"
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-01T22:48:04.630Z",
+      "last_pushed_at": "2026-12-01T22:48:04.630Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
