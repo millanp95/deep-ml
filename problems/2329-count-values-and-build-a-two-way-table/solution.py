@@ -6,15 +6,5 @@ def count_plans(df):
     pass
     counts = df.groupby("plan").agg("count")
     shares = counts / sum(counts["channel"])
-
-    cols = df["channel"].unique()
-
-    for c in cols:
-        s = []
-        for p in counts.index:
-            s.append(sum((df["plan"] == p) & (df["channel"]==c)))
-        shares[c] = s
-
-    table = shares[cols]
-    shares = shares["channel"]
-    return counts["channel"], shares, table
+    table = pd.crosstab(df["plan"], df["channel"])
+    return counts["channel"], shares["channel"], table

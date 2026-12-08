@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:11:40.544Z",
+  "generated_at": "2026-12-08T20:43:36.045Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -793,9 +793,9 @@
       "url": "https://www.deep-ml.com/problems/2329",
       "path": "problems/2329-count-values-and-build-a-two-way-table",
       "first_solved_at": "2026-12-08T04:11:39.734Z",
-      "last_pushed_at": "2026-12-08T04:11:39.734Z",
+      "last_pushed_at": "2026-12-08T20:43:37.959Z",
       "language": "python",
-      "lines": 21
+      "lines": 11
     }
   }
 }
